@@ -103,7 +103,7 @@ SQL-Retail-Store/
 │
 ├── Retail_Store_SQL_Project.sql
 ├── README.md
-└── Database_Schema.png (Optional)
+└── Retail_Store_SQL_Project_pdf.pdf
 ```
 
 ---
